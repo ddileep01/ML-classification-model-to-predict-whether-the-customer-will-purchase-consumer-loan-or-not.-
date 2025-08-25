@@ -1,0 +1,18 @@
+Meta data for SCustomer Financial Info Data
+
+The dataset contains information on customers financial profiles, including their demographics, financial products, and services usage. This data can be used for various analytical purposes, such as understanding customer behaviour, financial product usage, and creditworthiness.
+
+Customer ID :-  Unique identifier for each customer.
+Age : - Age of the customer in years.
+Years_Experience :- Number of years the customer has been working.
+Annual income :-  Customer's annual income in thousands of dollars.
+ZIP_Code  :- Home Address ZIP code. 
+Family_size  :- Number of family members.
+Avg_Spending :- Average spending on credit cards per month in thousands of dollars.
+Education_Level:- Educational qualification level of the customer (1: Undergrad; 2: Graduate; 3: Advanced/Professional)
+Mortgage:- Value of the mortgage loan if any, in thousands of dollars. ($000)
+Has_Securities_Account :- Indicates if the customer has a securities account.(0: No,1: Yes)
+Has_CD_Account :- Indicates if the customer has a certificate of deposit (CD) account.(0: No,1: Yes)
+Uses_Online_Banking :-Indicates if the customer uses online banking services.(0: No,1: Yes)
+Has_CreditCard :-Indicates if the customer has a credit card.(0: No ,1: Yes)
+Has_Consumer_Loan:-  Indicates if the customer has taken a consumer loan(0: No , 1: Yes) (Target Variable)
